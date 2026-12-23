@@ -19,29 +19,29 @@ Setup & Init	git init					Turn the current folder into a new local Git repositor
 git clone <url>								Download an existing remote repository to your computer.
 
 	
-Daily Snapshots	git status					Check which files are modified, staged, or untracked.
-	git add <file> (or .)					Move changes to the Staging Area (prepares them for a snapshot).
-	git commit -m "msg"						Save staged changes as a permanent snapshot with a message.
+Daily Snapshots	git status				||	Check which files are modified, staged, or untracked.
+	git add <file> (or .)				||	Move changes to the Staging Area (prepares them for a snapshot).
+	git commit -m "msg"					||	Save staged changes as a permanent snapshot with a message.
 
 	
-Branching	git switch -c <name>			Create a new branch and switch to it immediately.
-	git switch <name>						Move to an existing branch.
-	git merge <branch>						Combine another branch's history into your current branch.
-	git rebase <branch>						Reapply your branch's commits on top of another branch for a clean, linear history.
+Branching	git switch -c <name>		||	Create a new branch and switch to it immediately.
+	git switch <name>					||	Move to an existing branch.
+	git merge <branch>					||	Combine another branch's history into your current branch.
+	git rebase <branch>					||	Reapply your branch's commits on top of another branch for a clean, linear history.
 
 	
-Syncing Remotes	git pull					Fetch changes from the remote repo and merge them into your local branch (git pull --rebase avoids extra merge commits).
-	git push -u origin <branch>				Upload your local branch and its commits to the remote repository.
+Syncing Remotes	git pull				||	Fetch changes from the remote repo and merge them into your local branch (git pull --rebase avoids extra merge commits).
+	git push -u origin <branch>			||	Upload your local branch and its commits to the remote repository.
 
 	
-Inspect & Shelve	
-git log --oneline --graph					View a compact, visual history of commits and branches.
-git stash / git stash pop					Temporarily shelve uncommitted changes to switch branches cleanly, then restore them later.
+Inspect & Shelve	                     
+git log --oneline --graph				||	View a compact, visual history of commits and branches.
+git stash / git stash pop				||	Temporarily shelve uncommitted changes to switch branches cleanly, then restore them later.
 
 	
 Undo & Fix	
-git restore <file>							Discard uncommitted changes in a file back to the last commit.
-git commit --amend							Update the previous commit message or add forgotten staged changes to it.
+git restore <file>						||	Discard uncommitted changes in a file back to the last commit.
+git commit --amend						||	Update the previous commit message or add forgotten staged changes to it.
 	
 3. Team Branching Workflows
 1. GitHub Flow (Best for Continuous Delivery & Web Apps)
@@ -91,3 +91,11 @@ GitByBit	Guided, hands-on tutorials	Real Git binary	Interactive editor lessons
 Cheatsheet:
 1. https://www.atlassian.com/git/tutorials/atlassian-git-cheatsheet
 2. https://education.github.com/git-cheat-sheet-education.pdf
+
+Playground URL:
+1. https://learngitbranching.js.org/
+2. https://gitualize.com/
+3. https://git-web-engine.vercel.app/
+4. https://coddy.tech/playground/git
+5. https://gitbybit.com/
+6. https://ohmygit.org/
